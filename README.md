@@ -6,6 +6,17 @@ confirmed releases itself.
 
 Live app: _<paste your public URL>_  ·  Repo: _<paste your GitHub URL>_
 
+## Quick start on your computer (Windows / Mac / Linux)
+
+1. Install Node 18+ from nodejs.org.
+2. Get a Postgres database - pick ONE:
+   - **Easiest, no install:** create a free project at supabase.com or neon.tech, copy its connection string
+     into `DATABASE_URL` in the `.env` file (also set `PGSSL=true`).
+   - **Docker:** run `docker compose up -d` (the default `.env` already matches it).
+   - **Installed Postgres:** create a database called `seats` and edit `DATABASE_URL` in `.env`.
+3. In this folder run `npm install` (skip if `node_modules` is already here), then `npm start`.
+4. Open http://localhost:3000, sign up, create an event, hold seats, confirm.
+
 ## Run it
 
 ```bash

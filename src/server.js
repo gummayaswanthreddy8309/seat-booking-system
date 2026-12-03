@@ -1,3 +1,4 @@
+require('dotenv').config();
 const { app, sweepExpired } = require('./app');
 const { migrate, pool } = require('./db');
 
