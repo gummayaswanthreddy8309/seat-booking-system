@@ -1,0 +1,8 @@
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Update UI
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Load .env automatically, add docker-compose for local Postgres, quick start docs
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Docs: README with guarantee explanations, deploy config, PROMPTS.md draft
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | UI: login, events with live availability, holds with countdown, my bookings
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Tests: concurrent oversell, expiry, idempotency, ownership, reconcile
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | API: auth, events, row-locked holds, idempotent confirm, cancel, lazy expiry + sweeper
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Schema: reservations model, unique confirm key, DB-level capacity trigger (G1 backstop)
+gummayaswanthreddy8309 | gummayaswanthreddy04@gmail.com | Project setup: Express + pg, scripts, env example
